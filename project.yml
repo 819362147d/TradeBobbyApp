@@ -1,0 +1,34 @@
+name: TradeBobby
+options:
+  bundleIdPrefix: personal.tradebobby
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    CODE_SIGNING_ALLOWED: "NO"
+    CODE_SIGNING_REQUIRED: "NO"
+targets:
+  TradeBobby:
+    type: application
+    platform: iOS
+    sources:
+      - TradeBobby
+    info:
+      path: TradeBobby/Info.plist
+      properties:
+        CFBundleDisplayName: TradeBobby 终端
+        UILaunchStoryboardName: LaunchScreen
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: false
+          NSExceptionDomains:
+            10.7.0.1:
+              NSExceptionAllowsInsecureHTTPLoads: true
+              NSIncludesSubdomains: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: personal.tradebobby.terminal
+        TARGETED_DEVICE_FAMILY: "1"
