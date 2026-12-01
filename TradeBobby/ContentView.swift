@@ -46,7 +46,7 @@ struct ContentView: View {
                     Button {
                         loadFailed = false
                         reloadToken += 1
-                    } label {
+                    } label: {
                         Image(systemName: "arrow.clockwise")
                     }
                 }
